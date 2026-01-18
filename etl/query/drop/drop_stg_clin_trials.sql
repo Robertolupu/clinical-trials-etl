@@ -1,0 +1,1 @@
+DROP TABLE IF EXISTS etl.stg_clin_trials;

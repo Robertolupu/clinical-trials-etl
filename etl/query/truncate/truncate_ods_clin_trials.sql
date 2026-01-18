@@ -1,0 +1,1 @@
+TRUNCATE TABLE etl.ods_clin_trials;

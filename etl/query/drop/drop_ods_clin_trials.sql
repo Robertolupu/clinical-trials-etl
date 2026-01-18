@@ -1,0 +1,1 @@
+DROP TABLE IF EXISTS etl.ods_clin_trials;
